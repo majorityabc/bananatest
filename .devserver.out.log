@@ -1,0 +1,20 @@
+
+> my-v0-project@0.1.0 dev
+> next dev
+
+   ▲ Next.js 16.0.10 (Turbopack)
+   - Local:         http://localhost:3000
+   - Network:       http://192.168.0.120:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 717ms
+ GET / 200 in 2.8s (compile: 2.3s, render: 464ms)
+ POST /api/generate 200 in 14.4s (compile: 215ms, render: 14.2s)
+ POST /api/generate 200 in 17.5s (compile: 2ms, render: 17.5s)
+ GET / 200 in 201ms (compile: 6ms, render: 195ms)
+ POST /api/generate 200 in 12.5s (compile: 5ms, render: 12.5s)
+ POST /api/generate 200 in 16.2s (compile: 5ms, render: 16.2s)
+ GET / 200 in 284ms (compile: 10ms, render: 274ms)
+ POST /api/generate 200 in 15.9s (compile: 12ms, render: 15.9s)
+ POST /api/generate 200 in 21.6s (compile: 12ms, render: 21.6s)
